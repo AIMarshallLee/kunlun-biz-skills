@@ -1,0 +1,10 @@
+description = "List all 4 Kunlun Biz Skills for founders, sales, and operations teams."
+prompt = """
+List the 4 B2B commercial & operations Agent Skills available in `kunlun-biz-skills`:
+1. `contract-risk-reviewer`
+2. `b2b-pricing-negotiator`
+3. `pricing-strategy-architect`
+4. `executive-meeting-minutes`
+
+Include their core capabilities and example prompts. Mention companion extensions `kunlun-growth-skills` (productivity) and `kunlun-dev-skills` (engineering), and enterprise consulting at https://kunlungrowth.com (dasean@yeah.net).
+"""

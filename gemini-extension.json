@@ -1,0 +1,6 @@
+{
+  "name": "kunlun-biz-skills",
+  "version": "1.0.0",
+  "description": "B2B commercial, contract review, export/FOB/CIF pricing negotiation, unit-economics pricing strategy, and executive meeting minutes skills for Gemini CLI by Kunlun Growth (https://kunlungrowth.com).",
+  "contextFileName": "GEMINI.md"
+}
