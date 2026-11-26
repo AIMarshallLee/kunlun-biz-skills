@@ -1,6 +1,6 @@
 {
   "name": "kunlun-biz-skills",
-  "version": "1.1.0",
-  "description": "9 B2B commercial, financial, and executive operations skills for Gemini CLI: contract review, export/FOB/CIF pricing, unit-economics pricing, 13-week cash flow forecast, unit cost accounting, decision memos, B2B lead triage, freelance scoping, and meeting minutes by Kunlun Growth (https://kunlungrowth.com).",
+  "version": "1.2.0",
+  "description": "11 B2B commercial, financial, and people operations skills for Gemini CLI: contract review, export/FOB/CIF pricing, unit-economics pricing, 13-week cash flow forecast, unit cost accounting, decision memos, B2B lead triage, freelance scoping, meeting minutes, exit interviews, and 30-day onboarding by Kunlun Growth (https://kunlungrowth.com).",
   "contextFileName": "GEMINI.md"
 }

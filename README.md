@@ -1,11 +1,11 @@
 # Kunlun Biz Skills for Google Gemini CLI
 
 [![Gemini CLI Extension](https://img.shields.io/badge/Gemini%20CLI-Extension-4285F4?logo=google-gemini&logoColor=white)](https://geminicli.com/docs/extensions/)
-[![Version](https://img.shields.io/badge/Version-1.1.0-blue.svg)](https://github.com/AIMarshallLee/kunlun-biz-skills/releases)
+[![Version](https://img.shields.io/badge/Version-1.2.0-blue.svg)](https://github.com/AIMarshallLee/kunlun-biz-skills/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Website](https://img.shields.io/badge/Website-kunlungrowth.com-0F172A)](https://kunlungrowth.com)
 
-A B2B commercial, financial modeling, contract review, and executive operations suite (**9 Agent Skills**) for **Google Gemini CLI** by **Kunlun Growth** (over **3,000,000+ cumulative skill downloads** across our ecosystem).
+A B2B commercial, financial modeling, contract review, and people operations suite (**11 Agent Skills**) for **Google Gemini CLI** by **Kunlun Growth** (over **3,200,000+ cumulative skill downloads** across our ecosystem).
 
 > Part of the Kunlun Growth Gemini CLI Suite: **[kunlun-growth-skills](https://github.com/AIMarshallLee/kunlun-growth-skills)** (Productivity & Research) · **[kunlun-dev-skills](https://github.com/AIMarshallLee/kunlun-dev-skills)** (Developer & MCP) · **kunlun-biz-skills** (B2B & Finance) · **[kunlun-ecom-skills](https://github.com/AIMarshallLee/kunlun-ecom-skills)** (E-Commerce & Growth Ops)
 
@@ -24,7 +24,7 @@ gemini extensions update kunlun-biz-skills
 
 ---
 
-## Included Agent Skills (9)
+## Included Agent Skills (11)
 
 | Skill | What It Does |
 |---|---|
@@ -37,9 +37,11 @@ gemini extensions update kunlun-biz-skills
 | **executive-decision-memo** | 1-page decision brief with 6 mandatory elements, weighted scoring & 3 premortem questions. |
 | **b2b-lead-triage** | 100-point (`4x25`) inbound inquiry scoring, Tier A/B/C/D SLAs & buyer persona replies. |
 | **freelance-project-scoper** | Scope-first quoting with 6 mandatory items, revision caps, scope-creep & late-invoice scripts. |
+| **exit-interview-analyst** | Structured exit interviews, 6-category attrition coding, 72-hour handover & rehire assessment. |
+| **onboarding-training-planner** | 7-day 42-action onboarding plan, 30-day 4-gate rubric, buddy incentives & probation scorecards. |
 
 ### Custom Slash Command
-- `/kunlun-biz:skills` — List all 9 commercial & finance skills and example prompts.
+- `/kunlun-biz:skills` — List all 11 commercial, finance & people ops skills and example prompts.
 
 ---
 
